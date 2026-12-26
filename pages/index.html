@@ -1,2 +1,9 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="theme-color" content="#123646"/><meta name="description" content="直立或水平鰭片朝上的自然對流散熱片尺寸與散熱能力估算。"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-title" content="散熱片計算"/><link rel="manifest" href="./manifest.webmanifest"/><link rel="icon" type="image/png" href="./favicon.png"/><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"/><title>散熱片計算｜HS 2.0</title></head><body><div id="root"></div><script type="module" src="./main.tsx"></script></body></html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="theme-color" content="#123646"/><meta name="description" content="直立或水平鰭片朝上的自然對流散熱片尺寸與散熱能力估算。"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-title" content="散熱片計算"/><link rel="manifest" href="./manifest.webmanifest"/><link rel="icon" type="image/png" href="./favicon.png"/><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"/><title>散熱片計算｜HS 2.0</title><style>
+/* Keep the live dimension drawing first, alongside inputs on wide screens. */
+.workbench .result-column > .drawing-panel { order: -1; }
+@media (max-width: 740px) {
+  .workbench > .result-column { display: contents; }
+  .workbench > .result-column > .panel { width: 100%; min-width: 0; }
+}
+</style></head><body><div id="root"></div><script type="module" src="./main.tsx"></script></body></html>
